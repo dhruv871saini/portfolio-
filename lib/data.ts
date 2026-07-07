@@ -112,6 +112,7 @@ export const experience = [
 export const projects = [
   {
     id: "resumate",
+    num: "01",
     name: "ResuMate",
     year: "2025",
     tagline: "AI-powered resume optimization platform",
@@ -136,6 +137,7 @@ export const projects = [
 
   {
     id: "transformer",
+    num: "02",
     name: "Transformer",
     year: "2026",
     tagline: "Media transcoding engine with HLS output",
@@ -158,6 +160,7 @@ export const projects = [
 
   {
     id: "stacktask",
+    num: "03",
     name: "StackTask",
     year: "2025",
     tagline: "Modern productivity & task management platform",
@@ -179,6 +182,7 @@ export const projects = [
 
   {
     id: "deployflow",
+    num: "04",
     name: "DeployFlow",
     year: "2025",
     tagline: "Distributed cron & event scheduler",
@@ -199,6 +203,7 @@ export const projects = [
 
   {
     id: "chatterbox",
+    num: "05",
     name: "Chatter Box",
     year: "2025",
     tagline: "Real-time chat application with WebSockets",

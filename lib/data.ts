@@ -111,8 +111,32 @@ export const experience = [
 
 export const projects = [
   {
-    id: "resumate",
+    id: "repomind",
     num: "01",
+    name: "RepoMind",
+    year: "2026",
+    tagline: "RAG backend that answers questions about any GitHub repo",
+    desc: "Ingests a GitHub repository, parses code into function-level chunks across Python/TS/JS/Go/Java, embeds them with Ollama into ChromaDB, and builds an import graph in PostgreSQL. Ask pipeline retrieves by vector similarity, expands related files via the import graph, then grounds an Ollama chat answer in the retrieved code — with auditable Query/QueryChunk records of what grounded each response.",
+    stack: [
+      "FastAPI",
+      "Python",
+      "PostgreSQL",
+      "ChromaDB",
+      "Ollama",
+      "RAG",
+      "GitPython",
+      "SQLAlchemy",
+    ],
+    github: "https://github.com/dhruv871saini/RepoMind",
+    live: null,
+    accent: "#ff6b35",
+    featured: true,
+    badges: ["AI/LLM", "RAG", "Backend"],
+  },
+
+  {
+    id: "resumate",
+    num: "02",
     name: "ResuMate",
     year: "2025",
     tagline: "AI-powered resume optimization platform",
@@ -137,7 +161,7 @@ export const projects = [
 
   {
     id: "transformer",
-    num: "02",
+    num: "03",
     name: "Transformer",
     year: "2026",
     tagline: "Media transcoding engine with HLS output",
@@ -160,7 +184,7 @@ export const projects = [
 
   {
     id: "stacktask",
-    num: "03",
+    num: "04",
     name: "StackTask",
     year: "2025",
     tagline: "Modern productivity & task management platform",
@@ -182,7 +206,7 @@ export const projects = [
 
   {
     id: "deployflow",
-    num: "04",
+    num: "05",
     name: "DeployFlow",
     year: "2025",
     tagline: "Distributed cron & event scheduler",
@@ -203,7 +227,7 @@ export const projects = [
 
   {
     id: "chatterbox",
-    num: "05",
+    num: "06",
     name: "Chatter Box",
     year: "2025",
     tagline: "Real-time chat application with WebSockets",

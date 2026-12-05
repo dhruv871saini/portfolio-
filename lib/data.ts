@@ -19,7 +19,7 @@ export const person = {
 export const stats = [
   { value: 85, suffix: "%", label: "API latency reduced" },
   { value: 60, suffix: "fps", label: "Mobile feed performance" },
-  { value: 8, suffix: "+", label: "Production projects" },
+  { value: 9, suffix: "+", label: "Projects shipped" },
   { value: 1, suffix: "yr+", label: "Production experience" },
 ];
 
@@ -111,8 +111,22 @@ export const experience = [
 
 export const projects = [
   {
-    id: "repomind",
+    id: "auto-subtitle",
     num: "01",
+    name: "Auto-Subtitle Service",
+    year: "2026",
+    tagline: "Async video subtitle pipeline",
+    desc: "End-to-end subtitle service that returns source + translated .srt files and a per-video cost record. Idempotent steps and a persisted Sarvam job id guarantee a message never pays twice. Retries run through 30 s / 2 m / 10 m queues with a dead-letter queue and explicit retryable (429/5xx) vs permanent (403/4xx) error classification. Crash safety comes from a job lease plus a 60 s sweeper.",
+    stack: ["FastAPI", "RabbitMQ", "PostgreSQL", "Sarvam AI", "Python", "Dead-letter Queues"],
+    github: null as string | null,
+    live: null as string | null,
+    accent: "#f97316",
+    featured: true,
+    badges: ["Async", "AI", "Backend"],
+  },
+  {
+    id: "repomind",
+    num: "02",
     name: "RepoMind",
     year: "2026",
     tagline: "RAG backend that answers questions about any GitHub repo",
@@ -136,7 +150,7 @@ export const projects = [
 
   {
     id: "resumate",
-    num: "02",
+    num: "03",
     name: "ResuMate",
     year: "2025",
     tagline: "AI-powered resume optimization platform",
@@ -161,7 +175,7 @@ export const projects = [
 
   {
     id: "transformer",
-    num: "03",
+    num: "04",
     name: "Transformer",
     year: "2026",
     tagline: "Media transcoding engine with HLS output",
@@ -184,7 +198,7 @@ export const projects = [
 
   {
     id: "stacktask",
-    num: "04",
+    num: "05",
     name: "StackTask",
     year: "2025",
     tagline: "Modern productivity & task management platform",
@@ -206,7 +220,7 @@ export const projects = [
 
   {
     id: "deployflow",
-    num: "05",
+    num: "06",
     name: "DeployFlow",
     year: "2025",
     tagline: "Distributed cron & event scheduler",
@@ -227,7 +241,7 @@ export const projects = [
 
   {
     id: "chatterbox",
-    num: "06",
+    num: "07",
     name: "Chatter Box",
     year: "2025",
     tagline: "Real-time chat application with WebSockets",

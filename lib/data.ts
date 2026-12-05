@@ -1,7 +1,7 @@
 export const person = {
   name: "Dhruv Saini",
   initials: "DS",
-  role: "Software Developer Engineer",
+  role: "Full Stack Engineer",
   tagline: "OTT · AI Pipelines · Scalable Systems",
   currentCompany: "Mogi I/O",
   currentTitle: "SDE I",

@@ -1,5 +1,5 @@
 export const person = { name:'Dhruv Saini', email:'dhruvsaini871@gmail.com', phone:'+91 7011643240', linkedin:'https://linkedin.com/in/dhruv-saini-a88482241/', github:'https://github.com/dhruv871saini' };
-export const stats = [{value:85,suffix:"%",label:"API latency reduced"},{value:60,suffix:"fps",label:"Mobile feed performance"},{value:9,suffix:"+",label:"Projects shipped"},{value:1,suffix:"yr+",label:"Production experience"}];
+export const stats = [{value:85,suffix:"%",label:"API latency reduced"},{value:60,suffix:"fps",label:"Mobile feed performance"},{value:9,suffix:"+",label:"Projects shipped"},{value:2,suffix:"yr+",label:"Production experience"}];
 export const highlights = [
 {title:"Microservice Refactor",desc:"Refactored a 3-service chain into a Redis-coordinated design — eliminated cascading failures, cut p95 latency 85% (2000ms → 300ms), payload size ↓50%.",metric:"↓85% latency"},
 {title:"Async Write Pipelines",desc:"Rebuilt Continue Watching & Watch Later with write-behind pattern across AWS SQS, MongoDB, Redis — achieving sub-200ms perceived write latency in the UI.",metric:"<200ms writes"},

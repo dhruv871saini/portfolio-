@@ -35,7 +35,7 @@ export function Hero() {
         fontFamily: "var(--font-outfit)", fontWeight: 900,
         fontSize: "clamp(280px,30vw,480px)", lineHeight: 1,
         color: "transparent",
-        WebkitTextStroke: "1px rgba(94,234,212,0.04)",
+        WebkitTextStroke: "1px rgba(255,138,61,0.06)",
         userSelect: "none", pointerEvents: "none", letterSpacing: "-0.06em",
         zIndex: 0,
       }}>
@@ -65,8 +65,7 @@ export function Hero() {
             I build systems
           </span>
           <span className="t-hero hero-anim hero-anim-3" style={{
-            display: "block", color: "transparent",
-            WebkitTextStroke: "1.5px var(--accent)",
+            display: "block", color: "var(--text-2)",
             fontStyle: "normal",
           }}>
             that{" "}
@@ -81,7 +80,7 @@ export function Hero() {
             }}>
               don&apos;t break
             </span>
-            <span style={{ WebkitTextStroke: "1.5px var(--accent)", WebkitTextFillColor: "transparent" }}> under pressure.</span>
+            <span> under pressure.</span>
           </span>
         </h1>
 

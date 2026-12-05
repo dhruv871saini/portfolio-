@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhruv Saini — Full Stack Engineer</title>
+<meta name="description" content="Full Stack Engineer specializing in OTT platforms, AI pipelines, and scalable backend systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0c1230);--ink:light-dark(#121633,#eef0ff);--soft:light-dark(#555b7d,#a9afd6);
+ --line:light-dark(#e3e5f0,#232b5a);--cob:#2340d8;--cobd:light-dark(#1a31b0,#3654ff);
+ --lemon:light-dark(#fff1a8,#3a3510);--lemonInk:light-dark(#3d3500,#fff1a8);--red:#ff4b2b;--card:light-dark(#f6f7fc,#121a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.02em}
+a{color:inherit}
+.band{padding:clamp(44px,6vw,96px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid currentColor;background:none;font:inherit;font-weight:600;cursor:pointer;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--cob);color:#fff;border-bottom:1px solid #ffffff22}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);max-width:none}
+.mono{width:40px;height:40px;border-radius:12px;background:#fff;color:var(--cob);display:grid;place-items:center;font:700 16px "Familjen Grotesk";text-decoration:none;transform:rotate(-6deg);transition:transform .3s}
+.mono:hover{transform:rotate(6deg) scale(1.06)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:500;opacity:.85}
+nav ul a:hover{opacity:1;background:#ffffff1c}
+@media(max-width:600px){nav ul li:not(:last-child){display:none}}
+</style>
+<nav><div class="wrap">
+ <a class="mono" href="#top" aria-label="Back to top">DS</a>
+ <ul><li><a href="#work">Work</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Say hello</a></li></ul>
+</div></nav>
+
+<style>
+.hero{background:var(--cob);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hi{font-size:17px;opacity:.9;margin:0 0 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:7px;background:#ffffff1f;padding:4px 12px;border-radius:999px;font-size:14px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.hero h1{font-size:clamp(40px,6.2vw,76px);letter-spacing:-.035em;font-weight:700}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 span b{display:block;font-weight:inherit;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 span:nth-child(2) b{animation-delay:.15s;color:var(--lemon)}
+:root .hero h1 span:nth-child(2) b{color:#fff1a8}
+@keyframes rise{to{transform:none}}
+.hero p.d{max-width:56ch;font-size:17.5px;opacity:.9;margin:22px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta .solid{background:#fff;color:var(--cob);border-color:#fff}
+.cta .btn{transition:transform .2s}.cta .btn:hover{transform:translateY(-2px)}
+.fig{position:relative;aspect-ratio:600/380;width:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:600 13px Figtree,sans-serif;fill:#fff}
+.figcap{font-size:14px;opacity:.75;margin-top:10px;text-align:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+ <div>
+  <p class="hi"><span>Hi, I'm <strong>Dhruv Saini</strong> — Full Stack Engineer</span><span class="live"><i></i>SDE I at Mogi I/O</span></p>
+  <h1><span><b>I build systems that</b></span><span><b>don't break under pressure.</b></span></h1>
+  <p class="d">Full Stack Engineer crafting high-performance OTT platforms, AI-powered tools, and backend infrastructure that handles real scale — from 60 FPS mobile feeds to sub-300ms API responses.</p>
+  <div class="cta">
+   <a class="btn solid" href="#projects">See what I've built</a>
+   <a class="btn" href="#contact">Get in touch</a>
+  </div>
+ </div>
+ <div>
+  <div class="fig">
+   <svg viewBox="0 0 600 380" id="pipe" role="img" aria-label="Animated diagram: a video moves from upload through a queue and ffmpeg into four HLS quality rungs">
+    <defs>
+     <path id="p0" d="M110 190 L400 190 C440 190 430 60 480 60"/>
+     <path id="p1" d="M110 190 L400 190 C440 190 440 145 480 145"/>
+     <path id="p2" d="M110 190 L400 190 C440 190 440 235 480 235"/>
+     <path id="p3" d="M110 190 L400 190 C440 190 430 320 480 320"/>
+    </defs>
+    <g fill="none" stroke="#ffffff55" stroke-width="2" stroke-dasharray="4 6">
+     <use href="#p0"/><use href="#p1"/><use href="#p2"/><use href="#p3"/>
+    </g>
+    <g id="frames"></g>
+    <rect x="16" y="158" width="94" height="64" rx="12" fill="#fff"/>
+    <polygon points="52,176 52,204 74,190" fill="#2340d8"/>
+    <text x="63" y="246" text-anchor="middle">upload</text>
+    <g fill="#1a31b0" stroke="#fff" stroke-width="2">
+     <rect x="180" y="166" width="22" height="48" rx="5"/><rect x="208" y="166" width="22" height="48" rx="5"/><rect x="236" y="166" width="22" height="48" rx="5"/>
+    </g>
+    <text x="219" y="246" text-anchor="middle">queue</text>
+    <rect x="312" y="150" width="86" height="80" rx="16" fill="#fff1a8"/>
+    <g transform="translate(355 190)"><g class="gear"><circle r="16" fill="none" stroke="#2340d8" stroke-width="6" stroke-dasharray="7 5"/><circle r="5" fill="#2340d8"/></g></g>
+    <text x="355" y="256" text-anchor="middle">ffmpeg</text>
+    <g id="rungs"></g>
+   </svg>
+  </div>
+  <p class="figcap">Upload → queue → transcode → adaptive HLS. The kind of pipeline I ship.</p>
+ </div>
+</div></header>
+
+<style>
+.stats{background:var(--lemon);color:var(--lemonInk)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat strong{display:block;font:700 clamp(40px,5vw,60px)/1 "Familjen Grotesk";letter-spacing:-.03em;white-space:nowrap}
+.stat strong small{font-size:.45em;margin-left:3px;font-weight:600}
+.stat span{display:block;margin-top:8px;font-size:15px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats band" style="padding-block:clamp(32px,4vw,52px)"><div class="wrap" id="stats"></div></section>
+
+<style>
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.head p{color:var(--soft);max-width:52ch;margin:10px 0 0}
+.job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.jobside{position:sticky;top:96px;align-self:start}
+.jobside h3{font-size:28px}
+.jobside .role{font-weight:600;margin:6px 0 2px}.jobside .when{color:var(--soft);font-size:15px;white-space:nowrap}
+.jobside p{color:var(--soft);margin-top:16px}
+.now{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.hl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.h{background:var(--bg);padding:24px;transition:background .25s}
+.h:hover{background:var(--card)}
+.h .m{display:inline-block;font:700 15px "Familjen Grotesk";color:var(--cobd);background:color-mix(in srgb,var(--cob) 12%,transparent);padding:4px 10px;border-radius:8px;white-space:nowrap}
+.h h4{font:600 19px/1.25 "Familjen Grotesk";margin:14px 0 8px}
+.h p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:860px){.job{grid-template-columns:1fr}.jobside{position:static}}
+@media(max-width:600px){.hl{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+ <div class="head"><div><h2>Where I'm shipping right now</h2><p>One year in production, on a streaming platform where every millisecond shows up on someone's screen.</p></div></div>
+ <div class="job">
+  <aside class="jobside">
+   <h3><a href="https://mogi.io" target="_blank" rel="noopener">Mogi I/O</a><span class="now">Current</span></h3>
+   <div class="role">Software Development Engineer I</div>
+   <div class="when">Apr 2025 – Present</div>
+   <p>Building scalable OTT infrastructure, high-performance React Native feeds, and async backend systems for a media streaming platform.</p>
+  </aside>
+  <div class="hl" id="hl"></div>
+ </div>
+</div></section>
+
+<style>
+#projects{background:var(--card)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Figtree;cursor:pointer;transition:border-color .2s,background .2s}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{display:grid;gap:18px}
+.p{--a:#2340d8;background:var(--bg);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(18px,3vw,40px);position:relative;overflow:hidden;border:2px solid transparent;transition:border-color .3s,transform .3s}
+.p:hover{border-color:var(--a);transform:translateY(-3px)}
+.p::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--a);opacity:.12;transition:transform .5s}
+.p:hover::after{transform:scale(1.6)}
+.p .yr{font-size:14px;color:var(--soft)}
+.p h3{font-size:clamp(26px,3vw,34px);margin:6px 0 8px;letter-spacing:-.02em}
+.p .tag{font-weight:600;color:var(--a);filter:brightness(.85)}
+:root[data-theme=dark] .p .tag{filter:none}
+.p .desc{color:var(--soft);margin:0 0 16px;font-size:15.5px}
+.badges,.stack{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.badges li{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--a);color:#fff}
+.stack li{font-size:13.5px;padding:4px 10px;border-radius:8px;border:1.5px solid var(--line)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.links a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--card)}
+.links a.go{background:var(--a);color:#fff}
+.links .wip{color:var(--soft);font-size:14px;align-self:center}
+.p.small{grid-template-columns:1fr}
+.minor{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.more{font:600 22px "Familjen Grotesk";margin:30px 0 14px}
+@media(max-width:860px){.p{grid-template-columns:1fr}.minor{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+ <div class="head"><div><h2>Things I've built on my own time</h2><p>Mostly backend pipelines and AI tooling — the parts users never see, until they break.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div></div>
+ <div class="plist" id="feat"></div>
+ <h3 class="more" id="moreT">Smaller builds</h3>
+ <div class="minor" id="minor"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.sk h3{font-size:20px;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:14px}
+.sk ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{padding:6px 12px;border-radius:10px;background:var(--card);font-size:15px;transition:background .2s,color .2s;cursor:default}
+.sk li:hover{background:var(--cob);color:#fff}
+.edu{margin-top:56px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;padding:24px;border-radius:22px;background:var(--lemon);color:var(--lemonInk)}
+.edu .cap{width:56px;height:56px;border-radius:16px;background:var(--lemonInk);color:var(--lemon);display:grid;place-items:center;font:700 15px "Familjen Grotesk";flex:none}
+.edu h3{font-size:22px}.edu p{margin:4px 0 0;font-size:15px}
+@media(max-width:860px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+ <div class="head"><div><h2>What I work with</h2><p>From the React Native feed down to the queue that feeds it.</p></div></div>
+ <div class="sk" id="sk"></div>
+ <div class="edu">
+  <div class="cap">BCA</div>
+  <div><h3>Bachelor of Computer Applications</h3><p>Indira Gandhi National Open University (IGNOU) · Jul 2022 – Jul 2025</p><p>Computer Science, Data Structures, Web Development</p></div>
+ </div>
+</div></section>
+
+<style>
+footer{background:var(--cob);color:#fff}
+footer h2{font-size:clamp(40px,6vw,72px);letter-spacing:-.03em;max-width:14ch}
+footer .row{display:flex;gap:12px;flex-wrap:wrap;margin:32px 0 48px}
+footer .solid{background:#fff;color:var(--cob);border-color:#fff}
+.contacts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid #ffffff33;padding-top:28px}
+.contacts span{display:block;font-size:14px;opacity:.7}
+.contacts a,.contacts b{font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.contacts a:hover{text-decoration:underline}
+.fine{margin-top:40px;font-size:14px;opacity:.7}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;font-weight:600;transition:transform .35s;z-index:30}
+.toast.on{transform:translate(-50%,0)}
+@media(max-width:760px){.contacts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+ <h2>Got a system that needs to hold up? Let's talk.</h2>
+ <div class="row">
+  <button class="btn solid" id="copy">Copy my email</button>
+  <a class="btn" href="mailto:dhruvsaini871@gmail.com">Send an email</a>
+ </div>
+ <div class="contacts">
+  <div><span>Email</span><b>dhruvsaini871@gmail.com</b></div>
+  <div><span>Phone</span><b style="white-space:nowrap">+91 7011643240</b></div>
+  <div><span>LinkedIn</span><a href="https://linkedin.com/in/dhruv-saini-a88482241/" target="_blank" rel="noopener">dhruv-saini</a></div>
+  <div><span>GitHub</span><a href="https://github.com/dhruv871saini" target="_blank" rel="noopener">dhruv871saini</a></div>
+ </div>
+ <p class="fine">Dhruv Saini · Based in India · Built by hand, with a lot of coffee.</p>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const stats=[{value:85,suffix:"%",label:"API latency reduced"},{value:60,suffix:"fps",label:"Mobile feed performance"},{value:9,suffix:"+",label:"Projects shipped"},{value:1,suffix:"yr+",label:"Production experience"}];
+const highlights=[
+{title:"Microservice Refactor",desc:"Refactored a 3-service chain into a Redis-coordinated design — eliminated cascading failures, cut p95 latency 85% (2000ms → 300ms), payload size ↓50%.",metric:"↓85% latency"},
+{title:"Async Write Pipelines",desc:"Rebuilt Continue Watching & Watch Later with write-behind pattern across AWS SQS, MongoDB, Redis — achieving sub-200ms perceived write latency in the UI.",metric:"<200ms writes"},
+{title:"KLIP — Short-form Video Feed",desc:"React Native feed with gesture navigation and tight render discipline, holding ~60 FPS (17ms/frame). Social actions (likes/comments) under 100ms feedback.",metric:"60fps native"},
+{title:"OTP Passwordless Auth",desc:"End-to-end passwordless login across RN client, verification APIs, and session handoff — with defensive expiry, rate-limit, and predictable UX status mapping.",metric:"3-layer auth"},
+{title:"Push Notifications",desc:"Integrated OneSignal on React Native — permission prompts, foreground display, deep link routing, and actionable payloads (coupon copy-to-clipboard).",metric:"OneSignal"},
+{title:"Shoppable Reels Funnel",desc:"Built 3-step in-player commerce funnel (discovery → product → checkout) with caching-aware reads minimizing blocking calls on the watch surface.",metric:"3-step funnel"},
+{title:"Dual Analytics Pipelines",desc:"Designed two independent pipelines for revenue and storage/cost signals — supporting near-real-time troubleshooting views and daily batch rollups.",metric:"2 pipelines"},
+{title:"GCP Cost Automation",desc:"Automated GCP hygiene using schedules and retention policies across 3 resource families — reclaiming orphaned capacity and reducing recurring cloud waste.",metric:"3 families"}];
+const projects=[
+{name:"Auto-Subtitle Service",year:"2026",tagline:"Async video subtitle pipeline",desc:"End-to-end subtitle service that returns source + translated .srt files and a per-video cost record. Idempotent steps and a persisted Sarvam job id guarantee a message never pays twice. Retries run through 30 s / 2 m / 10 m queues with a dead-letter queue and explicit retryable (429/5xx) vs permanent (403/4xx) error classification. Crash safety comes from a job lease plus a 60 s sweeper.",stack:["FastAPI","RabbitMQ","PostgreSQL","Sarvam AI","Python","Dead-letter Queues"],github:null,live:null,accent:"#f97316",featured:true,badges:["Async","AI","Backend"]},
+{name:"RepoMind",year:"2026",tagline:"RAG backend that answers questions about any GitHub repo",desc:"Ingests a GitHub repository, parses code into function-level chunks across Python/TS/JS/Go/Java, embeds them with Ollama into ChromaDB, and builds an import graph in PostgreSQL. Ask pipeline retrieves by vector similarity, expands related files via the import graph, then grounds an Ollama chat answer in the retrieved code — with auditable Query/QueryChunk records of what grounded each response.",stack:["FastAPI","Python","PostgreSQL","ChromaDB","Ollama","RAG","GitPython","SQLAlchemy"],github:"https://github.com/dhruv871saini/RepoMind",live:null,accent:"#ff6b35",featured:true,badges:["AI/LLM","RAG","Backend"]},
+{name:"ResuMate",year:"2025",tagline:"AI-powered resume optimization platform",desc:"A full-stack AI platform that analyzes resumes against job descriptions, rewrites them to be ATS-optimized, and generates polished PDFs. Built a multi-stage AI pipeline with Gemini → Groq (LLaMA) → Ollama fallback chain for resilience. Features checkpoint-based PostgreSQL saves, Cloudinary file storage, four Puppeteer HTML-to-PDF templates, and resume parsing for PDF/DOCX files.",stack:["Next.js 15","Node.js","PostgreSQL","Gemini API","Groq","Ollama","Puppeteer","Cloudinary","TypeScript"],github:"https://github.com/dhruv871saini/resumate",live:"https://resumate-pink.vercel.app/",accent:"#00a6cc",featured:true,badges:["AI/LLM","Full Stack","Live"]},
+{name:"Transformer",year:"2026",tagline:"Media transcoding engine with HLS output",desc:"Upload-to-playback transcoding pipeline with 4-rung adaptive bitrate (1080p / 720p / 480p / 360p), HLS packaging, poster and thumbnail generation, storage-backed manifests, async worker orchestration, RabbitMQ fan-out, exponential backoff, and dead-letter queue handling.",stack:["Node.js","RabbitMQ","FFmpeg","HLS","AWS S3","Worker Pools","TypeScript"],github:"https://github.com/dhruv871saini/transformer-transcoding_engine-",live:null,accent:"#1fbf68",featured:true,badges:["Media","Async","HLS"]},
+{name:"StackTask",year:"2025",tagline:"Modern productivity & task management platform",desc:"A modern full-stack task management application focused on productivity, realtime updates, and clean workflow organization. Features secure JWT authentication, CRUD task management, priority levels, due dates, progress tracking, optimistic UI updates, and a fully responsive dashboard.",stack:["React.js","Node.js","MongoDB","Express.js","JWT","Redux"],github:"https://github.com/dhruv871saini/NewPortfolio",live:"https://todo-list-onl4.onrender.com",accent:"#22a352",featured:false,badges:["Full Stack","Productivity","Realtime"]},
+{name:"DeployFlow",year:"2025",tagline:"Distributed cron & event scheduler",desc:"A backend scheduling system for delayed jobs, recurring tasks, and distributed event execution. Includes retry queues, failure recovery, execution monitoring, modular worker services, Redis-backed scheduling, and scalable background processing.",stack:["Node.js","Cron","MongoDB","Express.js","Redis"],github:"https://github.com/dhruv871saini/deploy-event-schedular",live:"https://deploy-event-schedular.onrender.com",accent:"#d98a00",featured:false,badges:["Backend","Distributed","Scheduler"]},
+{name:"Chatter Box",year:"2025",tagline:"Real-time chat application with WebSockets",desc:"A production-grade one-to-one messaging application featuring real-time communication with Socket.IO, typing indicators, read receipts, online presence, JWT authentication, protected routes, and a responsive WhatsApp-inspired interface powered by an event-driven backend.",stack:["React.js","Node.js","Express.js","MongoDB","Socket.IO","JWT"],github:"https://github.com/dhruv871saini/chatterbox",live:"https://chatterbox-1-oum0.onrender.com",accent:"#8b5cf6",featured:false,badges:["Realtime","WebSocket","Full Stack"]}];
+const skills=[
+{category:"Frontend",items:["React.js","React Native","Next.js","TypeScript","Angular","Redux","Tailwind CSS"]},
+{category:"Backend",items:["Node.js","Express.js","REST APIs","Microservices","Event-driven Architecture","RabbitMQ"]},
+{category:"AI & LLM",items:["Gemini API","Groq (LLaMA)","Ollama","RAG pipelines","ChromaDB","LLM fallback chains"]},
+{category:"Databases",items:["MongoDB","PostgreSQL","MySQL","Redis","DynamoDB","ChromaDB"]},
+{category:"Cloud & DevOps",items:["AWS SQS","AWS S3","AWS EC2","Docker","Kubernetes","CI/CD","Jenkins","GCP"]},
+{category:"Media & Streaming",items:["HLS","FFmpeg","Video Transcoding","OTT Architecture","Puppeteer","OneSignal"]}];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const rungs=["1080p","720p","480p","360p"],ys=[60,145,235,320],cols=["#ff4b2b","#fff1a8","#ffffff","#7fe3ff"];
+$("rungs").innerHTML=rungs.map((r,i)=>`<rect x="480" y="${ys[i]-20}" width="104" height="40" rx="10" fill="#fff"/><text x="532" y="${ys[i]+5}" text-anchor="middle" style="fill:#2340d8">${r}.m3u8</text>`).join("");
+$("frames").innerHTML=reduce?"":[0,1,2,3].map(i=>[0,1].map(k=>`<rect x="-10" y="-7" width="20" height="14" rx="3" fill="${cols[i]}"><animateMotion dur="4s" repeatCount="indefinite" begin="${(i*0.5+k*2).toFixed(1)}s" rotate="auto"><mpath href="#p${i}"/></animateMotion></rect>`).join("")).join("");
+const gear=document.querySelector(".gear");
+if(!reduce){let a=0;const spin=()=>{a=(a+2)%360;gear.setAttribute("transform",`rotate(${a})`);requestAnimationFrame(spin)};spin()}
+
+$("stats").innerHTML=stats.map(s=>`<div class="stat"><strong><em data-v="${s.value}" style="font-style:normal">${reduce?s.value:0}</em><small>${esc(s.suffix)}</small></strong><span>${esc(s.label)}</span></div>`).join("");
+const statIO=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;statIO.disconnect();
+ document.querySelectorAll("[data-v]").forEach(el=>{const v=+el.dataset.v,t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1400),q=1-Math.pow(1-p,3);el.textContent=Math.round(v*q);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})})},{threshold:.5});
+if(!reduce)statIO.observe($("stats"));
+
+$("hl").innerHTML=highlights.map(h=>`<div class="h"><span class="m">${esc(h.metric)}</span><h4>${esc(h.title)}</h4><p>${esc(h.desc)}</p></div>`).join("");
+
+const card=(p,small)=>`<article class="p${small?" small":""}" style="--a:${esc(p.accent)}">
+ <div><div class="yr">${esc(p.year)}</div><h3>${esc(p.name)}</h3><div class="tag">${esc(p.tagline)}</div>
+ <ul class="badges">${p.badges.map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
+ <div class="links">${p.live?`<a class="go" href="${esc(p.live)}" target="_blank" rel="noopener">Open live site</a>`:""}${p.github?`<a href="${esc(p.github)}" target="_blank" rel="noopener">View code</a>`:""}${!p.live&&!p.github?`<span class="wip">Private repo — happy to walk through it</span>`:""}</div></div>
+ <div>${small?"":`<p class="desc">${esc(p.desc)}</p>`}${small?`<p class="desc" style="margin-top:14px">${esc(p.desc)}</p>`:""}<ul class="stack">${p.stack.map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div></article>`;
+const tags=["All",...new Set(projects.flatMap(p=>p.badges))].filter(t=>t==="All"||projects.filter(p=>p.badges.includes(t)).length>1);
+let cur="All";
+const renderP=()=>{const f=projects.filter(p=>cur==="All"||p.badges.includes(cur));
+ const feat=f.filter(p=>p.featured),min=f.filter(p=>!p.featured);
+ $("feat").innerHTML=feat.map(p=>card(p,false)).join("");
+ $("minor").innerHTML=min.map(p=>card(p,true)).join("");
+ $("moreT").style.display=min.length?"":"none";
+ $("filters").innerHTML=tags.map(t=>`<button type="button" data-t="${esc(t)}" aria-pressed="${t===cur}">${esc(t)}</button>`).join("")};
+$("filters").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.t;renderP()});
+renderP();
+
+$("sk").innerHTML=skills.map(s=>`<div><h3>${esc(s.category)}</h3><ul>${s.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
+
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),2200)};
+$("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText("dhruvsaini871@gmail.com");toast("Email copied")}catch(e){toast("dhruvsaini871@gmail.com")}});
+}
+</script>
+</body>
+</html>

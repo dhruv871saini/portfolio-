@@ -59,7 +59,7 @@ export function Projects() {
                   position: "absolute", right: 40, top: "50%", transform: "translateY(-50%)",
                   fontFamily: "var(--font-outfit)", fontWeight: 900,
                   fontSize: 160, lineHeight: 1, color: "transparent",
-                  WebkitTextStroke: `1px rgba(${p.accent === "#00d2ff" ? "0,210,255" : p.accent === "#a855f7" ? "168,85,247" : "94,234,212"},0.06)`,
+                  WebkitTextStroke: `1px rgba(${"255,138,61"},0.06)`,
                   userSelect: "none", pointerEvents: "none",
                 }}>
                   {p.num}
@@ -111,10 +111,9 @@ export function Projects() {
 
                     {/* Links */}
                     <div style={{ display: "flex", gap: 20, alignItems: "center" }}>
-                      <a href={p.github} target="_blank" rel="noopener noreferrer"
-                        className="btn-ghost-sm">
+                      {p.github && (<a href={p.github} target="_blank" rel="noopener noreferrer" className="btn-ghost-sm">
                         <GithubIcon /> GitHub <span className="arrow">→</span>
-                      </a>
+                      </a>)}
                       {p.live && (
                         <a href={p.live} target="_blank" rel="noopener noreferrer"
                           className="btn btn-solid" style={{ padding: "10px 20px", fontSize: 10 }}>
@@ -197,10 +196,9 @@ export function Projects() {
                 </div>
 
                 <div style={{ display: "flex", gap: 16, paddingTop: 4, borderTop: "1px solid var(--border)" }}>
-                  <a href={p.github} target="_blank" rel="noopener noreferrer"
-                    className="btn-ghost-sm">
+                  {p.github && (<a href={p.github} target="_blank" rel="noopener noreferrer" className="btn-ghost-sm">
                     <GithubIcon /> Code <span className="arrow">→</span>
-                  </a>
+                  </a>)}
                   {p.live && (
                     <a href={p.live} target="_blank" rel="noopener noreferrer"
                       className="btn-ghost-sm" style={{ color: "var(--green)" }}>

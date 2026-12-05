@@ -88,7 +88,7 @@ export function Experience() {
                         fontFamily: "var(--font-mono)", fontSize: 9,
                         letterSpacing: "0.08em",
                         color: "var(--accent)", background: "var(--accent-dim)",
-                        border: "1px solid rgba(94,234,212,0.15)",
+                        border: "1px solid rgba(255,138,61,0.15)",
                         padding: "2px 7px", borderRadius: 2,
                       }}>
                         {h.metric}

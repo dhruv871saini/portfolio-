@@ -1,4 +1,3 @@
-import { Cursor } from "@/components/Cursor";
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
@@ -12,10 +11,8 @@ export default function Home() {
   return (
     <>
       {/* Background texture layers */}
-      <div className="scan-bg" />
-      <div className="ambient-glow" />
+            <div className="ambient-glow" />
 
-      <Cursor />
       <Navbar />
 
       <main style={{ position: "relative", zIndex: 1 }}>

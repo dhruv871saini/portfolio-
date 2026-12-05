@@ -20,7 +20,7 @@ export const stats = [
   { value: 85, suffix: "%", label: "API latency reduced" },
   { value: 60, suffix: "fps", label: "Mobile feed performance" },
   { value: 9, suffix: "+", label: "Projects shipped" },
-  { value: 1, suffix: "yr+", label: "Production experience" },
+  { value: 2, suffix: "yr+", label: "Production experience" },
 ];
 
 export const skills = [

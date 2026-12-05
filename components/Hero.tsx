@@ -1,149 +1,85 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import { person, stats } from "@/lib/data";
+import { useEffect, useState } from "react";
 
-function Counter({ value, suffix }: { value: number; suffix: string }) {
-  const [n, setN] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const fired = useRef(false);
-  useEffect(() => {
-    const el = ref.current; if (!el) return;
-    const obs = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting && !fired.current) {
-        fired.current = true;
-        let i = 0; const steps = 48;
-        const iv = setInterval(() => {
-          i++; setN(Math.round((value * i) / steps));
-          if (i >= steps) clearInterval(iv);
-        }, 25);
-      }
-    }, { threshold: 0.3 });
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, [value]);
-  return <span ref={ref}>{n}{suffix}</span>;
+const rungs = ["1080p", "720p", "480p", "360p"];
+const ys = [60, 145, 235, 320];
+const cols = ["#ff4b2b", "#fff1a8", "#ffffff", "#7fe3ff"];
+
+function Pipeline() {
+  const [reduce, setReduce] = useState(true);
+  useEffect(() => setReduce(matchMedia("(prefers-reduced-motion: reduce)").matches), []);
+  return (
+    <svg viewBox="0 0 600 380" role="img" aria-label="Animated diagram: a video moves from upload through a queue and ffmpeg into four HLS quality rungs">
+      <defs>
+        <path id="p0" d="M110 190 L400 190 C440 190 430 60 480 60" />
+        <path id="p1" d="M110 190 L400 190 C440 190 440 145 480 145" />
+        <path id="p2" d="M110 190 L400 190 C440 190 440 235 480 235" />
+        <path id="p3" d="M110 190 L400 190 C440 190 430 320 480 320" />
+      </defs>
+      <g fill="none" stroke="#ffffff55" strokeWidth="2" strokeDasharray="4 6">
+        {[0, 1, 2, 3].map((i) => <use key={i} href={`#p${i}`} />)}
+      </g>
+      {!reduce && [0, 1, 2, 3].flatMap((i) => [0, 1].map((k) => (
+        <rect key={`${i}-${k}`} x="-10" y="-7" width="20" height="14" rx="3" fill={cols[i]}>
+          <animateMotion dur="4s" repeatCount="indefinite" begin={`${(i * 0.5 + k * 2).toFixed(1)}s`} rotate="auto">
+            <mpath href={`#p${i}`} />
+          </animateMotion>
+        </rect>
+      )))}
+      <rect x="16" y="158" width="94" height="64" rx="12" fill="#fff" />
+      <polygon points="52,176 52,204 74,190" fill="#2340d8" />
+      <text x="63" y="246" textAnchor="middle">upload</text>
+      <g fill="#1a31b0" stroke="#fff" strokeWidth="2">
+        <rect x="180" y="166" width="22" height="48" rx="5" />
+        <rect x="208" y="166" width="22" height="48" rx="5" />
+        <rect x="236" y="166" width="22" height="48" rx="5" />
+      </g>
+      <text x="219" y="246" textAnchor="middle">queue</text>
+      <rect x="312" y="150" width="86" height="80" rx="16" fill="#fff1a8" />
+      <g transform="translate(355 190)">
+        <g>
+          {!reduce && <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite" />}
+          <circle r="16" fill="none" stroke="#2340d8" strokeWidth="6" strokeDasharray="7 5" />
+          <circle r="5" fill="#2340d8" />
+        </g>
+      </g>
+      <text x="355" y="256" textAnchor="middle">ffmpeg</text>
+      {rungs.map((r, i) => (
+        <g key={r}>
+          <rect x="480" y={ys[i] - 20} width="104" height="40" rx="10" fill="#fff" />
+          <text x="532" y={ys[i] + 5} textAnchor="middle" style={{ fill: "#2340d8" }}>{r}.m3u8</text>
+        </g>
+      ))}
+    </svg>
+  );
 }
 
 export function Hero() {
   return (
-    <section id="hero" style={{ minHeight: "100vh", display: "flex", alignItems: "center",
-      padding: "120px 48px 80px", position: "relative", overflow: "hidden" }}>
-
-      {/* Large background letter */}
-      <div aria-hidden style={{
-        position: "absolute", right: "-2%", top: "5%",
-        fontFamily: "var(--font-outfit)", fontWeight: 900,
-        fontSize: "clamp(280px,30vw,480px)", lineHeight: 1,
-        color: "transparent",
-        WebkitTextStroke: "1px rgba(255,138,61,0.06)",
-        userSelect: "none", pointerEvents: "none", letterSpacing: "-0.06em",
-        zIndex: 0,
-      }}>
-        DS
-      </div>
-
-      {/* Vertical line accent */}
-      <div aria-hidden style={{
-        position: "absolute", left: 48, top: 120, bottom: 80,
-        width: 1,
-        background: "linear-gradient(to bottom, transparent, var(--border-hi) 30%, var(--border-hi) 70%, transparent)",
-        zIndex: 0,
-      }} />
-
-      <div style={{ position: "relative", zIndex: 1, maxWidth: 900 }}>
-
-        {/* Eyebrow */}
-        <div className="t-label hero-anim hero-anim-1"
-          style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 28 }}>
-          <span style={{ width: 32, height: 1, background: "var(--accent)", display: "inline-block" }} />
-          {person.currentTitle} @ {person.currentCompany} &nbsp;·&nbsp; {person.tagline}
+    <header className="hero band" id="top">
+      <div className="wrap">
+        <div>
+          <p className="hi">
+            <span>Hi, I&apos;m <strong>Dhruv Saini</strong> — Full Stack Engineer</span>
+            <span className="live"><i />SDE I at Mogi I/O</span>
+          </p>
+          <h1>
+            <span><b>I build systems that</b></span>
+            <span><b>don&apos;t break under pressure.</b></span>
+          </h1>
+          <p className="d">
+            Full Stack Engineer crafting high-performance OTT platforms, AI-powered tools, and backend infrastructure that handles real scale — from 60 FPS mobile feeds to sub-300ms API responses.
+          </p>
+          <div className="cta">
+            <a className="btn solid" href="#projects">See what I&apos;ve built</a>
+            <a className="btn" href="#contact">Get in touch</a>
+          </div>
         </div>
-
-        {/* Headline — mixed serif/sans signature */}
-        <h1 className="hero-anim hero-anim-2" style={{ marginBottom: 24 }}>
-          <span className="t-hero" style={{ display: "block" }}>
-            I build systems
-          </span>
-          <span className="t-hero hero-anim hero-anim-3" style={{
-            display: "block", color: "var(--text-2)",
-            fontStyle: "normal",
-          }}>
-            that{" "}
-            <span style={{
-              fontFamily: "var(--font-fraunces)", fontWeight: 300,
-              fontStyle: "italic",
-              WebkitTextStroke: "0",
-              background: "linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%)",
-              WebkitBackgroundClip: "text",
-              backgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-            }}>
-              don&apos;t break
-            </span>
-            <span> under pressure.</span>
-          </span>
-        </h1>
-
-        {/* Description */}
-        <p className="t-body hero-anim hero-anim-4"
-          style={{ maxWidth: 540, marginBottom: 44, color: "var(--text-2)" }}>
-          Full Stack Engineer crafting{" "}
-          <strong style={{ color: "var(--text)", fontWeight: 500 }}>high-performance OTT platforms</strong>,{" "}
-          <strong style={{ color: "var(--text)", fontWeight: 500 }}>AI-powered tools</strong>, and backend
-          infrastructure that handles real scale —{" "}
-          <strong style={{ color: "var(--accent)", fontWeight: 500 }}>60 FPS mobile feeds</strong> to{" "}
-          <strong style={{ color: "var(--accent)", fontWeight: 500 }}>sub-300ms API responses</strong>.
-        </p>
-
-        {/* CTAs */}
-        <div className="hero-anim hero-anim-5" style={{ display: "flex", gap: 14, flexWrap: "wrap", marginBottom: 72 }}>
-          <a href="#projects" className="btn btn-solid">
-            <span className="btn-inner">View Projects</span>
-          </a>
-          <a href={`mailto:${person.email}`} className="btn btn-outline">
-            Let&apos;s Talk
-          </a>
-          <a href="https://github.com/dhruv871saini" target="_blank" rel="noopener noreferrer"
-            className="btn btn-outline" style={{ gap: 8 }}>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-            </svg>
-            GitHub
-          </a>
-        </div>
-
-        {/* Stats row */}
-        <div className="hero-anim hero-anim-6"
-          style={{ display: "flex", gap: 0, paddingTop: 36, borderTop: "1px solid var(--border)", flexWrap: "wrap" }}>
-          {stats.map((s, i) => (
-            <div key={i} style={{
-              flex: "1 1 120px", paddingRight: 28,
-              borderRight: i < stats.length - 1 ? "1px solid var(--border)" : "none",
-              marginRight: i < stats.length - 1 ? 28 : 0, paddingBottom: 8,
-            }}>
-              <div style={{
-                fontFamily: "var(--font-outfit)", fontWeight: 800,
-                fontSize: "clamp(28px,3vw,44px)", lineHeight: 1,
-                color: "var(--accent)", letterSpacing: "-0.03em", marginBottom: 6,
-              }}>
-                <Counter value={s.value} suffix={s.suffix} />
-              </div>
-              <div className="t-label" style={{ fontSize: 9 }}>{s.label}</div>
-            </div>
-          ))}
+        <div>
+          <div className="fig"><Pipeline /></div>
+          <p className="figcap">Upload → queue → transcode → adaptive HLS. The kind of pipeline I ship.</p>
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <div style={{
-        position: "absolute", bottom: 32, left: 48,
-        display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 8,
-        opacity: 0, animation: "heroFade 0.8s ease forwards 1.3s",
-      }}>
-        <div style={{ width: 1, height: 48, background: "linear-gradient(to bottom, var(--accent), transparent)",
-          animation: "scrollPulse 1.6s ease-in-out infinite" }} />
-        <span className="t-label" style={{ fontSize: 9 }}>Scroll</span>
-      </div>
-    </section>
+    </header>
   );
 }

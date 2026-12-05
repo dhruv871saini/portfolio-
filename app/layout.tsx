@@ -1,30 +1,19 @@
 import type { Metadata } from "next";
-import { Outfit, JetBrains_Mono, Fraunces } from "next/font/google";
-import { Providers } from "./providers";
 import "./globals.css";
-
-const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap", weight: ["400","500","700"] });
-const fraunces = Fraunces({ subsets: ["latin"], variable: "--font-fraunces", display: "swap", weight: ["300","400"] });
 
 export const metadata: Metadata = {
   title: "Dhruv Saini — Full Stack Engineer",
-  description: "Full Stack Engineer specializing in OTT platforms, AI pipelines, and scalable backend systems. React Native · Node.js · TypeScript · AWS.",
-  keywords: ["Full Stack Engineer","React Native","Node.js","OTT","TypeScript","AWS","AI","Dhruv Saini"],
-  authors: [{ name: "Dhruv Saini", url: "https://github.com/dhruv871saini" }],
-  openGraph: {
-    title: "Dhruv Saini — Full Stack Engineer",
-    description: "Building high-performance media platforms, AI tools, and scalable systems.",
-    type: "website",
-  },
+  description: "Full Stack Engineer specializing in OTT platforms, AI pipelines, and scalable backend systems.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${outfit.variable} ${mono.variable} ${fraunces.variable}`}>
-        <Providers>{children}</Providers>
-      </body>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
